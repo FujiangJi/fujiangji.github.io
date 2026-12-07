@@ -2,6 +2,34 @@
   "checked_on": "2026-10-08",
   "papers": [
     {
+      "id": "manuscript-2",
+      "doi": "10.1111/gcb.71207",
+      "link": "https://doi.org/10.1111/gcb.71207",
+      "title": "Field-Based Hyperspectral Measurements Capture a Biocrust Successional Regression in a Long-Term Climate Change Experiment",
+      "authors": [
+        "Ji, F.",
+        "Reed, S. C.",
+        "Villarreal, M. L.",
+        "Lauria, C.",
+        "Rutherford, W. A.",
+        "Chen, M.",
+        "Howell, A.",
+        "Smith, W. K."
+      ],
+      "citation": "2026, 32(12), e71207",
+      "journal": "Global Change Biology",
+      "abstract": "Using a long-term climate manipulation experiment established in 2005, this study evaluates whether field-based hyperspectral measurements of naturally mixed surfaces can estimate biocrust fractional cover and capture climate-driven community change. A fine-tuned one-dimensional convolutional neural network (1D-CNN) performed best, with R² of 0.584 and 0.576 for early- and late-successional biocrust cover. Prediction was strongest for lightly pigmented cyanobacteria and weakest for lichens (R² = 0.124). Under combined warming and altered precipitation, observed late-successional cover declined by 37.3% ± 19.2% and early-successional cover increased by 36.3% ± 10.9%; predicted changes were −22.6% ± 10.4% and +32.5% ± 6.7%, respectively. These field measurements provide a proof of concept for estimating continuous biocrust cover fractions and detecting ecologically meaningful successional regression. The framework offers a pathway toward landscape-scale monitoring with airborne and satellite hyperspectral missions.",
+      "role": "lead",
+      "final_publication_date": "2026-12-06",
+      "citation_checked_on": "2026-12-06",
+      "citation_sources": [
+        "https://api.crossref.org/works/10.1111/gcb.71207"
+      ],
+      "abstract_source": "https://api.crossref.org/works/10.1111/gcb.71207",
+      "abstract_status": "Summary checked on 2026-12-06 against the final publisher abstract in Crossref.",
+      "note": "Promoted from the manuscript list; existing anchor retained for incoming links. Corresponding-author designation retained from the existing author-supplied manuscript entry; Crossref does not identify corresponding authors."
+    },
+    {
       "id": "publication-1",
       "doi": "10.1016/j.rse.2026.115385",
       "link": "https://doi.org/10.1016/j.rse.2026.115385",
@@ -319,6 +347,6 @@
       "note": "No matching official JCR value verified for the Chinese journal; badges removed."
     }
   },
-  "manuscripts": "Eight unpublished manuscripts have no public publication record; their status is preserved.",
+  "manuscripts": "Seven unpublished manuscripts remain. The former manuscript-2 was published as 10.1111/gcb.71207 and moved to the published first-author group on 2026-12-06.",
   "sort": "Website display order follows the CV: first-author papers precede other corresponding-author papers within one First / Corresponding Author group, followed by co-author papers. Manuscripts and presentations retain the CV's explicit sequence."
 }
