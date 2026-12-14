@@ -347,6 +347,177 @@
       "note": "No matching official JCR value verified for the Chinese journal; badges removed."
     }
   },
-  "manuscripts": "Seven unpublished manuscripts remain. The former manuscript-2 was published as 10.1111/gcb.71207 and moved to the published first-author group on 2026-12-06.",
-  "sort": "Website display order follows the CV: first-author papers precede other corresponding-author papers within one First / Corresponding Author group, followed by co-author papers. Manuscripts and presentations retain the CV's explicit sequence."
+  "manuscripts": "Eight manuscripts: manuscript-5 is accepted for publication; manuscript-1, manuscript-7, manuscript-3, manuscript-4 and manuscript-6 are under review; manuscript-8 and manuscript-9 are in preparation. Published articles remain separate.",
+  "sort": "Website display order follows the CV: first-author papers precede other corresponding-author papers within one First / Corresponding Author group, followed by co-author papers. Manuscripts and presentations retain the CV's explicit sequence.",
+  "manuscript_status_updates": [
+    {
+      "id": "manuscript-7",
+      "status": "under review",
+      "journal": "Nature Plants",
+      "updated_on": "2026-12-13",
+      "source": "Author-provided status update; submission date not specified."
+    },
+    {
+      "id": "manuscript-5",
+      "status": "accepted",
+      "journal": "ISPRS Journal of Photogrammetry and Remote Sensing",
+      "updated_on": "2026-12-13",
+      "source": "Author-provided status update; acceptance date and final publication details not specified."
+    },
+    {
+      "id": "manuscript-9",
+      "title": "Hyperspectral reflectance predicts synchronous rainfall pulse-driven photosynthetic, nutrient, and pigment responses in a semiarid C4 grass",
+      "authors": [
+        "William K. Smith",
+        "Fujiang Ji",
+        "Daphna Uni",
+        "Xian Wang",
+        "Jessica Guo",
+        "Logan Berry",
+        "Joel A. Biederman",
+        "Nate Pierce",
+        "Hamid Dashti",
+        "William A. Rutherford",
+        "Jenifer Diehl",
+        "Andrew Feldman",
+        "Yin Liu",
+        "Min Chen",
+        "Shawn P. Serbin",
+        "Dan Potts",
+        "Russell L. Scott",
+        "Sasha C. Reed",
+        "Miguel Villarreal",
+        "Trace Martyn",
+        "Elise Gornish",
+        "Wen Zhang",
+        "David J.P. Moore",
+        "William K. Smith"
+      ],
+      "formatted_authors": [
+        "Smith, W. K.",
+        "Ji, F.",
+        "Uni, D.",
+        "Wang, X.",
+        "Guo, J.",
+        "Berry, L.",
+        "Biederman, J. A.",
+        "Pierce, N.",
+        "Dashti, H.",
+        "Rutherford, W. A.",
+        "Diehl, J.",
+        "Feldman, A.",
+        "Liu, Y.",
+        "Chen, M.",
+        "Serbin, S. P.",
+        "Potts, D.",
+        "Scott, R. L.",
+        "Reed, S. C.",
+        "Villarreal, M.",
+        "Martyn, T.",
+        "Gornish, E.",
+        "Zhang, W.",
+        "Moore, D. J. P.",
+        "Smith, W. K."
+      ],
+      "corresponding_author": "William K. Smith (University of Arizona)",
+      "status": "in preparation",
+      "year": 2026,
+      "updated_on": "2026-12-13",
+      "source": "Author-supplied manuscript draft, R0, November 2026.",
+      "summary": "Manuscript in preparation. At the RainManSR experiment in Arizona, this study combines repeated measurements of leaf gas exchange, chemistry and hyperspectral reflectance in the perennial C4 grass Digitaria californica. Treatments receive the same total growing-season rainfall but differ in pulse size and frequency: about 17.5 mm every 7 days versus 51 mm every 21 days. The draft reports that fewer, larger pulses sustained photosynthetic capacity, foliar nitrogen and chlorophyll further into drydown, consistent with greater deep-soil water availability. Leaf reflectance captured variation in chlorophyll, nitrogen and Vcmax, with weaker prediction of xanthophyll cycle conversion. These leaf-scale measurements help connect changing rainfall regimes with coordinated plant physiological responses and their spectral signatures.",
+      "summary_status": "Summary checked against the draft abstract, methods and results.",
+      "note": "The first and last authors are both named William K. Smith, affiliated with the University of Arizona and Wake Forest University, respectively; both entries are retained as in the source.",
+      "display_authors": "Smith, W. K.; Ji, F.; Uni, D.; Wang, X.; Guo, J.; Berry, L.; Biederman, J. A.; Pierce, N., et al.",
+      "display_note": "Website author list abbreviated at the author’s request on 2026-12-13; full source author list retained for verification."
+    }
+  ],
+  "conference_presentations_added_2026_12_13": [
+    {
+      "id": "presentation-agu-2026-2075659",
+      "title": "A Framework for PACE Land Surface Reflectance Retrieval and BRDF Correction",
+      "authors": [
+        "Yin Liu",
+        "Fujiang JI",
+        "Zhuosen Wang",
+        "Hamid Dashti",
+        "William Kolby Smith",
+        "Min Chen"
+      ],
+      "formatted_authors": [
+        "Liu, Y.",
+        "Ji, F.",
+        "Wang, Z.",
+        "Dashti, H.",
+        "Smith, W. K.",
+        "Chen, M."
+      ],
+      "role": "coauthor",
+      "venue": "AGU Annual Meeting 2026",
+      "date": "2026-12-10",
+      "session_code": "A43L-0001",
+      "url": "https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Paper/2075659",
+      "checked_on": "2026-12-13",
+      "source": "Citation metadata embedded in the official AGU meeting page."
+    },
+    {
+      "id": "presentation-agu-2026-2094933",
+      "title": "Physics-guided retrieval of plant functional trait coordination from PRISMA imaging spectroscopy",
+      "authors": [
+        "Lang Qiao",
+        "Fujiang Ji",
+        "Junxiong Zhou",
+        "Hangkai You",
+        "Licheng LIU",
+        "Min Chen"
+      ],
+      "formatted_authors": [
+        "Qiao, L.",
+        "Ji, F.",
+        "Zhou, J.",
+        "You, H.",
+        "Liu, L.",
+        "Chen, M."
+      ],
+      "role": "coauthor",
+      "venue": "AGU Annual Meeting 2026",
+      "date": "2026-12-09",
+      "session_code": "B31L-1958",
+      "url": "https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Paper/2094933",
+      "checked_on": "2026-12-13",
+      "source": "Citation metadata embedded in the official AGU meeting page."
+    },
+    {
+      "id": "presentation-agu-2026-2072063",
+      "title": "New opportunities for global monitoring of vulnerable biological soil crusts",
+      "authors": [
+        "William Kolby Smith",
+        "Fujiang Ji",
+        "Sasha Reed",
+        "Miguel L Villarreal",
+        "Min Chen",
+        "Arnon Karnieli",
+        "Emilio Rodríguez-Caballero",
+        "Bettina Weber",
+        "Stefanie Herrmann"
+      ],
+      "formatted_authors": [
+        "Smith, W. K.",
+        "Ji, F.",
+        "Reed, S.",
+        "Villarreal, M. L.",
+        "Chen, M.",
+        "Karnieli, A.",
+        "Rodríguez-Caballero, E.",
+        "Weber, B.",
+        "Herrmann, S."
+      ],
+      "role": "coauthor",
+      "venue": "AGU Annual Meeting 2026",
+      "date": "2026-12-07",
+      "session_code": "GC12B-07",
+      "url": "https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Paper/2072063",
+      "checked_on": "2026-12-13",
+      "source": "Citation metadata embedded in the official AGU meeting page."
+    }
+  ]
 }

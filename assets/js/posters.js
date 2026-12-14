@@ -13,7 +13,7 @@
   const zoomOut = dialog.querySelector('[data-poster-zoom-out]');
   const pdfLink = dialog.querySelector('[data-poster-pdf]');
   const imageLink = dialog.querySelector('[data-poster-original]');
-  const manifestUrl = new URL('../data/posters.json?v=20261008-posters79-final', document.currentScript.src);
+  const manifestUrl = new URL('../data/posters.json?v=20261213-agu105', document.currentScript.src);
   let manifestPromise;
   let posters;
   let poster;

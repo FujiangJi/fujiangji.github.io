@@ -210,7 +210,7 @@
 
   async function loadLocale() {
     if (!localePromise) {
-      localePromise = Promise.all(['common', page].map(name => fetch(new URL(name + '.json?v=20261206-gcb104', localeRoot)).then(response => {
+      localePromise = Promise.all(['common', page].map(name => fetch(new URL(name + '.json?v=20261213-rainman107', localeRoot)).then(response => {
         if (!response.ok) throw new Error('Translation unavailable');
         return response.json();
       }))).then(([common, current]) => { dictionary = {...common, ...current}; }).catch(error => { localePromise = null; throw error; });

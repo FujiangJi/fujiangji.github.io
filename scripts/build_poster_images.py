@@ -3,6 +3,8 @@
 Run with the bundled Python environment (Pillow) and Poppler installed.
 Initial import: pass --sources with a JSON list containing poster metadata and
 local source PDF paths. Rebuilds use the copied PDFs and existing manifest.
+Use --only ID [ID ...] to render new or revised posters while retaining other
+entries, which must already have their generated assets and manifest metadata.
 """
 import argparse
 import hashlib
@@ -27,14 +29,21 @@ def resized(image, destination, edge, quality):
     return result.size
 
 
-def build(sources):
+def build(sources, only=None):
     entries = json.loads(sources.read_text())
+    selected = set(only) if only else None
+    if selected and selected - {entry['id'] for entry in entries}:
+        raise ValueError('Unknown poster IDs: ' + ', '.join(sorted(selected - {entry['id'] for entry in entries})))
     PDFS.mkdir(parents=True, exist_ok=True)
     IMAGES.mkdir(parents=True, exist_ok=True)
     output = []
     for entry in entries:
         entry = dict(entry)
         identifier = entry['id']
+        if selected is not None and identifier not in selected:
+            entry.pop('source', None)
+            output.append(entry)
+            continue
         pdf = PDFS / f'{identifier}.pdf'
         source = Path(entry.pop('source')) if 'source' in entry else pdf
         if source.resolve() != pdf.resolve():
@@ -74,10 +83,12 @@ def build(sources):
     MANIFEST.parent.mkdir(parents=True, exist_ok=True)
     MANIFEST.write_text(json.dumps(output, ensure_ascii=False, indent=2) + '\n')
     thumbnail_bytes = sum((IMAGES / entry['id'] / 'thumb.webp').stat().st_size for entry in output)
-    print(f'All five thumbnails: {thumbnail_bytes / 1_000_000:.2f} MB', flush=True)
+    print(f'Gallery thumbnails ({len(output)} posters): {thumbnail_bytes / 1_000_000:.2f} MB', flush=True)
 
 
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--sources', type=Path, default=MANIFEST)
-    build(parser.parse_args().sources)
+    parser.add_argument('--only', nargs='+', help='Render only these poster IDs; retain other manifest entries and assets')
+    args = parser.parse_args()
+    build(args.sources, args.only)
