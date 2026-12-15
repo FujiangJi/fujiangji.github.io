@@ -135,6 +135,46 @@
       "abstract_notes": "The publisher abstract gives RMSE values that conflict with Table 4 and the conclusion. The website summary reports the consistently stated R² values and omits the disputed error metric."
     },
     {
+      "id": "manuscript-5",
+      "doi": "10.1016/j.isprsjprs.2026.12.014",
+      "link": "https://doi.org/10.1016/j.isprsjprs.2026.12.014",
+      "title": "From biocrust organic constituents to spaceborne mapping: A transferable hyperspectral framework for drylands",
+      "authors": [
+        "Karnieli, A.",
+        "Chen, J.",
+        "Herrmann, S.",
+        "Ji, F.",
+        "Marais, E.",
+        "Martinez-Sanchez, J. F.",
+        "Noy, K.",
+        "Panov, N.",
+        "Rodríguez-Caballero, E.",
+        "Silver, M.",
+        "Reed, S. C.",
+        "Smith, W. K.",
+        "Villarreal, M.",
+        "Weber, B.",
+        "Zaady, E."
+      ],
+      "citation": "2027, 244, 427–449",
+      "journal": "ISPRS Journal of Photogrammetry and Remote Sensing",
+      "abstract": "This study develops a constituent-based approach to mapping biological soil crusts using spectral responses associated with photosynthetic and protective pigments, soil organic matter and cellulose. Field spectra from eight dryland regions were analyzed with partial least squares regression and discriminant analysis, identifying five recurring spectral regions centered near 361, 462, 689, 902 and 2056 nm. Five indices—Crust Index, NDVI, Scytonemin Index, Biocrust Organic Matter Index and Satellite Cellulose Absorption Index—were applied to EnMAP and EMIT imagery. EnMAP indices contrasted biocrust-covered Negev dunes with disturbed dunes in adjacent Sinai, while EMIT captured a regional rainfall gradient and short-term greening after precipitation. EMIT’s near-ultraviolet coverage also enabled mapping of a scytonemin-related signal. Comparisons with Landsat-9 and Sentinel-2 showed complementary capabilities and systematic differences among sensor index distributions, highlighting the need for sensor-specific calibration. The framework connects field spectroscopy with interpretable regional satellite monitoring and potential future global applications.",
+      "role": "coauthor",
+      "final_publication_date": "2027-02",
+      "publication_date_type": "issue month",
+      "published_online": "2026-12-15",
+      "accepted_on": "2026-12-07",
+      "citation_checked_on": "2026-12-15",
+      "citation_sources": [
+        "https://api.crossref.org/works/10.1016/j.isprsjprs.2026.12.014",
+        "https://api.elsevier.com/content/article/pii/S0924271626006386"
+      ],
+      "abstract_source": "https://doi.org/10.1016/j.isprsjprs.2026.12.014",
+      "abstract_status": "Summary verified against the final publisher PDF supplied by the author on 2026-12-15.",
+      "source_pdf_sha256": "0fc91922176086ee06f72955c02a64e13b8a4f32aa6012d599abb5982deaec5e",
+      "note": "Online date is 2026-12-15; formal citation uses issue year 2027. Existing manuscript-5 anchor retained for incoming links."
+    },
+    {
       "id": "publication-10",
       "doi": "10.1038/s41467-026-78347-6",
       "link": "https://doi.org/10.1038/s41467-026-78347-6",
@@ -347,7 +387,7 @@
       "note": "No matching official JCR value verified for the Chinese journal; badges removed."
     }
   },
-  "manuscripts": "Eight manuscripts: manuscript-5 is accepted for publication; manuscript-1, manuscript-7, manuscript-3, manuscript-4 and manuscript-6 are under review; manuscript-8 and manuscript-9 are in preparation. Published articles remain separate.",
+  "manuscripts": "Seven manuscripts remain: manuscript-1, manuscript-7, manuscript-3, manuscript-4 and manuscript-6 are under review; manuscript-8 and manuscript-9 are in preparation. Former manuscript-5 is published as 10.1016/j.isprsjprs.2026.12.014.",
   "sort": "Website display order follows the CV: first-author papers precede other corresponding-author papers within one First / Corresponding Author group, followed by co-author papers. Manuscripts and presentations retain the CV's explicit sequence.",
   "manuscript_status_updates": [
     {
@@ -359,10 +399,14 @@
     },
     {
       "id": "manuscript-5",
-      "status": "accepted",
+      "status": "published",
       "journal": "ISPRS Journal of Photogrammetry and Remote Sensing",
-      "updated_on": "2026-12-13",
-      "source": "Author-provided status update; acceptance date and final publication details not specified."
+      "updated_on": "2026-12-15",
+      "source": "Final publisher PDF, Crossref and Elsevier publication records.",
+      "published_online": "2026-12-15",
+      "publication_year": 2027,
+      "citation": "2027, 244, 427–449",
+      "doi": "10.1016/j.isprsjprs.2026.12.014"
     },
     {
       "id": "manuscript-9",

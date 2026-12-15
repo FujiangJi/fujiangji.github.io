@@ -187,7 +187,6 @@
   "Published in Global Change Biology, 32(12), e71207, on December 6, 2026. First author and co-corresponding author. The field-based proof of concept offers a pathway toward landscape-scale biocrust monitoring with airborne and satellite hyperspectral missions.": "2026年12月6日发表于 Global Change Biology，32卷12期，文章号e71207。第一作者及共同通讯作者。该地面实验验证了方法的可行性，为未来借助机载与星载高光谱任务开展景观尺度结皮监测提供了路径。",
   "Can diagnostic spectral responses of biocrust organic constituents support transferable mapping across dryland regions?": "生物结皮有机组成成分的诊断性光谱响应，能否支持不同干旱区之间可迁移的制图？",
   "Spectral measurements from eight dryland regions are analyzed using PLS regression and discriminant analysis. The framework targets photosynthetic and protective pigments, soil organic matter, and cellulose, and applies constituent-related indices to EnMAP and EMIT imagery.": "对来自八个干旱区的光谱测量进行 PLS 回归和判别分析，针对光合与保护性色素、土壤有机质及纤维素建立框架，并将成分相关指数应用于 EnMAP 和 EMIT 影像。",
-  "Five consistent spectral regions are identified and combined into constituent-related indices, connecting ground spectroscopy with spaceborne mapping.": "识别五个一致的光谱区域，并组合为成分相关指数，连接地面光谱与星载制图。",
   "Reflectance Spectroscopy": "反射光谱",
   "Can reflectance spectroscopy distinguish biocrust successional stages under both dry and wet conditions?": "反射光谱能否在干、湿条件下区分生物结皮演替阶段？",
   "The manuscript uses a 350–2500 nm spectroscopy library of more than 700 samples spanning dry and wet conditions. A hierarchical scheme separates biocrusts from bare soil and resolves lightly-pigmented cyanobacteria, darkly-pigmented cyanobacteria, nitrogen-fixing lichens, non-nitrogen-fixing lichens, and mosses.": "稿件使用包含700余个样本、涵盖干湿条件的350—2500 nm光谱库，采用分层方案区分结皮与裸土，并识别浅色蓝藻、深色蓝藻、固氮地衣、非固氮地衣和苔藓。",
@@ -256,13 +255,14 @@
   "Research | Fujiang Ji": "研究 | 纪甫江",
   "Explore Fujiang Ji's research on plant functional traits, forest fragmentation, dryland biocrusts, imaging spectroscopy, and ecosystem function.": "探索纪甫江关于植物功能性状、森林破碎化、干旱区生物结皮、成像光谱与生态系统功能的研究。",
   "Under review at Nature Plants. First author and co-corresponding author.": "Nature Plants 审稿中，第一作者及共同通讯作者。",
-  "Accepted for publication in ISPRS Journal of Photogrammetry and Remote Sensing. Co-author.": "已获 ISPRS Journal of Photogrammetry and Remote Sensing 接收，共同作者。",
-  "Accepted": "已接收",
   "6 studies": "6 项研究",
   "Rainfall Pulses": "降水脉冲",
   "Leaf Spectroscopy": "叶片光谱",
   "How do rainfall pulse size and frequency affect coordinated leaf physiological responses when total rainfall is held constant, and can leaf spectroscopy track these changes?": "在降水总量相同的条件下，单次降水量和降水频率如何影响叶片生理过程的协同响应？叶片光谱能否追踪这些变化？",
   "At the RainManSR experiment in Arizona, repeated leaf measurements of Digitaria californica compare frequent small rainfall pulses (about 17.5 mm every 7 days) with infrequent large pulses (about 51 mm every 21 days) under equal total growing-season rainfall. Gas exchange, leaf chemistry and hyperspectral reflectance are analyzed together.": "在亚利桑那州 RainManSR 实验中，对 Digitaria californica 开展重复叶片观测。在生长季降水总量相同的条件下，对比频繁的小量降水（约每7天17.5毫米）与间隔较长的大量降水（约每21天51毫米），结合分析气体交换、叶片化学性状和高光谱反射率。",
   "The draft reports that infrequent, larger pulses sustained photosynthetic capacity, foliar nitrogen and chlorophyll further into drydown, consistent with greater deep-soil water availability. Leaf reflectance tracked changes in chlorophyll, nitrogen and Vcmax, while xanthophyll cycle conversion was harder to predict.": "稿件结果表明，间隔较长、单次降水量较大的处理，使光合能力、叶片氮含量和叶绿素在土壤干燥过程中维持较高水平，与深层土壤水分更充足的观测一致。叶片反射率可追踪叶绿素、氮含量与 Vcmax 的变化，而叶黄素循环转化程度较难预测。",
-  "Manuscript in preparation. Co-author.": "稿件准备中，共同作者。"
+  "Manuscript in preparation. Co-author.": "稿件准备中，共同作者。",
+  "Five spectral regions were combined into constituent-related indices and applied to EnMAP and EMIT imagery. EnMAP indices highlighted contrasts between Negev and adjacent Sinai dunes, while EMIT captured a regional rainfall gradient and post-rainfall greening. Its near-ultraviolet coverage also supported scytonemin-related mapping. Comparisons with Landsat-9 and Sentinel-2 indicate that sensor-specific calibration is required.": "将五个光谱区域组合为与组成成分相关的指数，并应用于 EnMAP 和 EMIT 影像。EnMAP 指数反映了内盖夫与毗邻西奈沙丘之间的差异；EMIT 则捕捉到区域降水梯度及降水后的绿度增加，其近紫外波段还支持 scytonemin 相关信号的制图。与 Landsat-9 和 Sentinel-2 的比较表明，需要针对传感器开展校准。",
+  "Published online on December 15, 2026; assigned to ISPRS Journal of Photogrammetry and Remote Sensing, 244 (2027), 427–449. Co-author.": "2026年12月15日在线发表，正式刊载于 ISPRS Journal of Photogrammetry and Remote Sensing，2027年第244卷，427–449页。共同作者。",
+  "Published": "已发表"
 }
